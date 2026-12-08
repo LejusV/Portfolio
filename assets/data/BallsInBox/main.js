@@ -29,13 +29,24 @@ function tick()
   lasttime = timenow;
 }
 
-function startSimul()
+function initWebGL()
 {
   var canvas = document.getElementById("webglcanvas");
   initWGL(canvas);
+}
+
+function startSimul1()
+{
   simul=new Simulation(1.0,1.0,1.0,30);
   simul.initGraphics();
 
   tick();
 }
 
+function startSimul2()
+{
+  simul=new Simulation2();
+  simul.initGraphics();
+
+  tick();
+}

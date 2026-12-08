@@ -60,6 +60,14 @@
     "mediaJson": "media.json"
   },
   {
+    "id": "project-12",
+    "category": "anim",
+    "titleKey": "project12",
+    "descKey": "project12_desc",
+    "mediaPath": "../assets/img/projects/12",
+    "mediaJson": "media.json"
+  },
+  {
     "id": "project-8",
     "category": "modeling_3d",
     "titleKey": "project8",
